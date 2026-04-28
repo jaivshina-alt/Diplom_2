@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+allure_results/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+*.egg-info/
